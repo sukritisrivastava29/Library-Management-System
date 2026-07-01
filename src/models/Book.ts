@@ -1,3 +1,4 @@
+import { Genre } from "./Genre";
 export interface Book {
   id: number;
   name: string;
